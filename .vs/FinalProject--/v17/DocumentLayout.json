@@ -1,0 +1,584 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|c:\\users\\lenovo\\source\\repos\\finalproject--\\finalproject--\\userpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserBuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\UserBuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\userbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\kategoricontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\kategoricontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\kategoricontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\kategoricontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\registercontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\registercontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\Model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\userriwayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userriwayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PeminjamanControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\PeminjamanControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\bukucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\bukucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\bukucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\bukucontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\rakcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\rakcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\rakcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\rakcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\penerbitcontrolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\penerbitcontrolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\AuthorControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\AuthorControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\authorcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\authorcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\userriwayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userriwayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\LoginControll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\LoginControll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\registercontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\registercontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\Form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\Form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:FinalProject--\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\peminjamancontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\peminjamancontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\userpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\userpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\logincontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\logincontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\penerbitcontrolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\penerbitcontrolcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|FinalProject--||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\finalproject--\\bukucontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F93E7E-9D82-4BDE-BBC3-196F94FF53B3}|FinalProject--\\FinalProject--.csproj|solutionrelative:finalproject--\\bukucontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Program.cs",
+              "RelativeToolTip": "FinalProject--\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:04:12.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KategoriControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\KategoriControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\KategoriControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\KategoriControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\KategoriControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:19:06.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthorControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\AuthorControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\AuthorControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\AuthorControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\AuthorControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:07:07.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BukuControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\BukuControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.cs",
+              "RelativeToolTip": "FinalProject--\\BukuControl.cs",
+              "ViewState": "AgIAAGsCAAAAAAAAAAAYwHACAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:03:37.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\DashboardControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\DashboardControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\DashboardControl.cs",
+              "RelativeToolTip": "FinalProject--\\DashboardControl.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAYwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:03:19.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KategoriControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\KategoriControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\KategoriControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\KategoriControl.cs",
+              "RelativeToolTip": "FinalProject--\\KategoriControl.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:02:58.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PenerbitControlcs.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PenerbitControlcs.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\PenerbitControlcs.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PenerbitControlcs.cs",
+              "RelativeToolTip": "FinalProject--\\PenerbitControlcs.cs",
+              "ViewState": "AgIAABYCAAAAAAAAAAAYwCgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:02:03.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PenerbitControlcs.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PenerbitControlcs.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\PenerbitControlcs.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PenerbitControlcs.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\PenerbitControlcs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:01:58.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RakControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RakControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\RakControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RakControl.cs",
+              "RelativeToolTip": "FinalProject--\\RakControl.cs",
+              "ViewState": "AgIAAPEBAAAAAAAAAAAYwAMCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:01:40.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RakControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RakControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\RakControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RakControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\RakControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:01:37.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterControll.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RegisterControll.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\RegisterControll.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RegisterControll.cs",
+              "RelativeToolTip": "FinalProject--\\RegisterControll.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAYwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:01:26.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterControll.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RegisterControll.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\RegisterControll.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\RegisterControll.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\RegisterControll.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:01:22.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginControll.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\LoginControll.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\LoginControll.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\LoginControll.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\LoginControll.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:59:59.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Koneksi.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Koneksi.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Koneksi.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Koneksi.cs",
+              "RelativeToolTip": "FinalProject--\\Koneksi.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:57:56.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form1.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form1.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:58:01.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DashboardControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\DashboardControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\DashboardControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\DashboardControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\DashboardControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:57:49.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BukuControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\BukuControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\BukuControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:57:48.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FinalProject--",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\FinalProject--.csproj",
+              "RelativeDocumentMoniker": "FinalProject--\\FinalProject--.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\FinalProject--.csproj",
+              "RelativeToolTip": "FinalProject--\\FinalProject--.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-20T03:57:40.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BukuControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.Designer.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\BukuControl.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\BukuControl.Designer.cs",
+              "RelativeToolTip": "FinalProject--\\BukuControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T03:57:02.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Model.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Model.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Model.cs",
+              "RelativeToolTip": "FinalProject--\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T02:12:32.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginControll.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\LoginControll.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\LoginControll.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\LoginControll.cs",
+              "RelativeToolTip": "FinalProject--\\LoginControll.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAYwGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:03:06.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form1.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form1.cs",
+              "RelativeToolTip": "FinalProject--\\Form1.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:02:45.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthorControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\AuthorControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\AuthorControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\AuthorControl.cs",
+              "RelativeToolTip": "FinalProject--\\AuthorControl.cs",
+              "ViewState": "AgIAAK4BAAAAAAAAAAAYwMABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:59:55.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserService.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserService.cs",
+              "RelativeToolTip": "FinalProject--\\UserService.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAgwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:47:07.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserPeminjaman.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserPeminjaman.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserPeminjaman.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserPeminjaman.cs",
+              "RelativeToolTip": "FinalProject--\\UserPeminjaman.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEMAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:21:46.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserPeminjaman.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserPeminjaman.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserPeminjaman.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserPeminjaman.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\UserPeminjaman.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:03:14.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRiwayat.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserRiwayat.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserRiwayat.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserRiwayat.cs",
+              "RelativeToolTip": "FinalProject--\\UserRiwayat.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAwCABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:30:48.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserRiwayat.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserRiwayat.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserRiwayat.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserRiwayat.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\UserRiwayat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T00:33:27.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form2.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form2.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form2.cs",
+              "RelativeToolTip": "FinalProject--\\Form2.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAYwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:46:13.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form2.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form2.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form2.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T04:55:00.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserBuku.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserBuku.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserBuku.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserBuku.cs",
+              "RelativeToolTip": "FinalProject--\\UserBuku.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADAAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:52:00.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserBuku.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserBuku.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\UserBuku.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\UserBuku.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\UserBuku.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:12:16.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PeminjamanControl.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PeminjamanControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\PeminjamanControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PeminjamanControl.cs",
+              "RelativeToolTip": "FinalProject--\\PeminjamanControl.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAYwAEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T01:22:24.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PeminjamanControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PeminjamanControl.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\PeminjamanControl.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\PeminjamanControl.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\PeminjamanControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:57:13.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form3.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form3.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form3.cs",
+              "RelativeToolTip": "FinalProject--\\Form3.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAcwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:25:21.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form3.cs",
+              "RelativeDocumentMoniker": "FinalProject--\\Form3.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\FinalProject--\\FinalProject--\\Form3.cs [Design]",
+              "RelativeToolTip": "FinalProject--\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T03:45:47.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
